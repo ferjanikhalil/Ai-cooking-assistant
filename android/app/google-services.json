@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "206357018700",
+    "project_id": "ai-cooking-assistant-a176b",
+    "storage_bucket": "ai-cooking-assistant-a176b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206357018700:android:995499a35e61f9ddc4dce9",
+        "android_client_info": {
+          "package_name": "com.example.ai_cooking_assisting"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVs-kkdvq8pbDNyhUNnGDNgWYY4ZlttYU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
